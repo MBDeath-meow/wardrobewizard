@@ -1,0 +1,8 @@
+{
+  "name": "WardrobeWizard",
+  "description": "Your AI-powered personal stylist and digital wardrobe manager. Organize your clothes, get daily outfit suggestions based on weather, and rediscover forgotten items.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
